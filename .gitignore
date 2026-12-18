@@ -11,3 +11,5 @@ irenv/
 *.joblib
 *.npy
 *.npz
+raw/
+.vscode/

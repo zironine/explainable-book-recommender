@@ -1,0 +1,47 @@
+=== class 0 -> mapped to 'Children' (4686 books)
+over-represented words: dink,, Dink,, scaredy, crayons, preschoolers, ladybug, Ladybug, www.natgeoed.org/commoncorefor, Geographic, Stink, junie, Junie
+  - dog heaven . in newbery medalist cynthia rylant's classic bestseller, the author comforts readers young and old who have lost a dog. recommended highly by pet lovers around the world, dog heaven not o
+  - the saturdays . meet the melendys! the four melendy children live with their father and cuffy, their beloved housekeeper, in a worn but comfortable brownstone in new york city. there's thirteen-year-o
+  - the legend of rock paper scissors . you've played the game. now read the legend of how it all began . . . long ago, in an ancient and distant realm called the kingdom of backyard, there lived a warrio
+
+=== class 1 -> mapped to 'Graphic Comics' (4934 books)
+over-represented words: X-Men:, wolverine,, #1-4., kieron, X-Factor, Inhumans, superman,, ryoma, Lemire, hulk,, masterworks:, Rebirth,
+  - captain america: winter soldier (the ultimate graphic novels collection: publication order, #7) . the questions plaguing captain america's dreams and memories have been answered in the most brutal way
+  - the punisher max, vol. 5: the slavers . on a pitch-black brooklyn night, in a dead-end alley, frank castle brutally dispatches a crew of albanian thugs menacing a young woman. her name is viorica, she
+  - pandora hearts, volume 10 . a century before, in sablier, a forbidden portal was flung wide by a boy, vincent, in his single-minded desire to protect his brother, gilbert. and thus did that foolhardy 
+
+=== class 2 -> mapped to 'Paranormal Fantasy' (4351 books)
+over-represented words: zimmer, yellowrock, Yellowrock, dragonlance, daine, Daine, silverberg, Silverberg, (dark-hunter,, (dragonlance:, middle-earth., Rings.
+  - blood, fangs and going furry (jane yellowrock #3.2) . (in the compilation cat tales) when police officer rick lafleur is infected with the taint of black were-leopard, he goes to jane yellowrock for h
+  - into the storm . a knight of cygnar follows a strict moral code. his integrity is beyond reproach. he holds himself to the highest standards whether dealing with friend or foe. and he values honor abo
+  - book of the dead 2: still dead . an anthology of horror stories based on the universe of george a. romero features stories by nancy collins, douglas winter, and bram stoker award-winner elizabeth mass
+
+=== class 3 -> mapped to 'History & Biography' (4567 books)
+over-represented words: churchill's, maturin, campaigns, shirer, Shirer, boleyn, Boleyn, Churchill's, historians,, philippa, Philippa, napoleonic
+  - the man in the ice . s/t: the discovery of a 5000-year-old body reveals the secrets of the stone age list of illustrations prologue discovery, recovery, investigation the iceman's equipment the iceman
+  - a regency christmas vii . set in regency england and america, here are five christmas love stories that are at once humorous, deeply romantic, and full of holiday lore. authors include mary balogh, jo
+  - lyon's gate (brides, #9) . the follow-up to the "new york times" bestselling "the sherbrook twins" jason sherbrooke longs to breed and race his own horses, but it's a spirited woman who will claim his
+
+=== class 4 -> mapped to 'Crime & Mystery Thriller' (4888 books)
+over-represented words: flavia, Longmire, d.d., Superintendent, (stephanie, evanovich, Evanovich, Flavia, clancy's, falco, Falco, longmire
+  - white fire (pendergast, #13) . past and present collide as special agent pendergast uncovers mysterious connections between a string of 19th century bear attacks in a colorado mining town, a fabled, l
+  - freaks (jane rizzoli & maura isles, #8.5) . a bizarre death comes with a supernatural twist. homicide cop jane rizzoli and medical examiner maura isles have seen their fair share of mortal crimes, but
+  - badlands (cassie dewell, #2) . grimstad, north dakota - a place people used to be from, but were never headed to - has struck oil. as pipelines snake across the prairie, oil flows out and men and mone
+
+=== class 5 -> mapped to 'Poetry' (1226 books)
+over-represented words: Ginsberg, poem's, ginsberg, Poets, haiku, sonnets, Poems, poems., poetry., poems, poets, poets.
+  - ruba'iyat of omar khayyam . this is a new selection from the ruba'iyat of omar khayyam, the famed poet of iran. it differs from other selections in that the entries here are chosen with emphasis on au
+  - the more loving one . free online poetry. from random house's boldtype. excerpted from the voice of the poet: w.h. auden by w.h. auden. Free online poetry. From Random House's Boldtype. Excerpted from
+  - circles of hell . 'i truly thought i'd never make it back.' ten of the most memorable and most terrifying cantos from dante's inferno. introducing little black classics: 80 books for penguin's 80th bi
+
+=== class 6 -> mapped to 'Romance' (4440 books)
+over-represented words: cynster, Cynster, toys], macomber, Macomber, kyoko, Kyoko, ferro, dougie, Dougie, image;, outpouring
+  - talan's treasure (supernatural mates #5) . a romantic winter retreat for the shifters turns into a fight with mother nature...and a killer. when adrian and talan decide they need to spend some time al
+  - mercy (buchanan-renard #2) . like his fbi agent brother nick, theo buchanan is devoted to his crime-fighting career. unlike his brother, he works the other side of the desk as an esteemed justice depa
+  - holiday weekend (buchanan house, #5) . ryan orchard moved from small-town idaho to portland almost two years ago and still feels like a hick. when paulie nesbitt dumped him, he wasn't even surprised. 
+
+=== class 7 -> mapped to 'Young Adult' (4502 books)
+over-represented words: zom-b, clary, shadowhunters, Clary, shadowhunter, Shadowhunter, virals, Shadowhunters, celaena, Celaena, (fearless,, flamel
+  - the phantom limb . isaac is the new kid in town. his mother, vera, is in the hospital with a mysterious illness, and the only person left to care for isaac is his distant grandfather. friendless and o
+  - silent witness . this is an alternate cover edition of isbn 0590557165 / 9780590557160. when lucy monroe's friend, allen, dies, lucy is faced with sorting through his stuff. there's not much - just a 
+  - we are the ants . from the author of the five stages of andrew brawley comes a brand-new novel about a teenage boy who must decide whether or not the world is worth saving. henry denton has spent year
