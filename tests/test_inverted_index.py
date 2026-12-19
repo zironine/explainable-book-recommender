@@ -5,54 +5,49 @@ from src.indexing.inverted_index import InvertedIndex
 books = [
     {
         "book_id": "B1",
-        "title": "The Young Wizard",
-        "description": "A young wizard discovers magic magic.",
-        "genre": "Fantasy"
+        "title": "Harry Potter",
+        "description": "A young wizard discovers magic."
     },
     {
         "book_id": "B2",
-        "title": "The Dragon",
-        "description": "A wizard fights a dragon.",
-        "genre": "Fantasy"
+        "title": "The Hobbit",
+        "description": "A wizard helps a hobbit fight a dragon."
     },
     {
         "book_id": "B3",
-        "title": "The Mystery",
-        "description": "A detective discovers a mystery.",
-        "genre": "Mystery"
+        "title": "The Silent Patient",
+        "description": "A detective investigates a mysterious crime."
     }
 ]
 
-
-# Build the index
 index = InvertedIndex()
 index.build_index(books)
 
-
 print("Number of documents:", index.document_count)
-print("Vocabulary size:", len(index.get_vocabulary()))
-print("Average document length:", index.average_document_length)
 
+print("\nTitle vocabulary:")
+print(index.get_vocabulary("title"))
 
-print("\nInverted Index:")
+print("\nDescription vocabulary:")
+print(index.get_vocabulary("description"))
 
-for term, postings in index.index.items():
-    print(term, "->", postings)
+print("\nTitle postings for 'harri':")
+print(index.get_postings("harri", "title"))
 
+print("\nDescription postings for 'wizard':")
+print(index.get_postings("wizard", "description"))
 
-print("\nDocument Frequency:")
-for term, frequency in index.document_frequency.items():
-    print(term, "->", frequency)
+print("\nTitle average length:")
+print(index.title_average_document_length)
 
+print("\nDescription average length:")
+print(index.description_average_document_length)
 
-print("\nTerm Frequency:")
-print("wizard in B1:", index.get_term_frequency("wizard", "B1"))
-print("magic in B1:", index.get_term_frequency("magic", "B1"))
+print("\nSearch 'Harry Potter' in title:")
+print(index.search_documents("Harry Potter", field="title"))
 
+print("\nSearch 'dragon' in description:")
+print(index.search_documents("dragon", field="description"))
 
-print("\nPostings for wizard:")
-print(index.get_postings("wizard"))
-
-
-print("\nSearch for 'wizard magic':")
-print(index.search_documents("wizard magic"))
+print("\nSearch 'wizard' in both fields:")
+print(index.search_documents("wizard"))
