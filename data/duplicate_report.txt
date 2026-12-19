@@ -1,0 +1,134 @@
+Removed duplicate records analysed: 975
+Duplicate groups: 852  (group size -> count: {2: 764, 3: 67, 4: 12, 5: 4, 6: 5})
+Removed duplicates with a description under 10 words: 2
+
+A. complete copy (same title, description, genre): 14 (1.4%)
+C. same description and genre, DIFFERENT title: 959 (98.4%)
+D. same description, DIFFERENT title and genre: 2 (0.2%)
+
+##### Examples for A. complete copy (same title, description, genre)
+  kept row 162 (class 0) title: 'myths and legends (the new junior classics: the young folks shelf of books #3)'
+  dropped row 209 (class 0) title: 'myths and legends (the new junior classics: the young folks shelf of books #3)'
+    description: 'contains: 10 greek/roman myths, some by thomas bulfinch or nathaniel hawthorne; 9 norse myths; 6 myths from india; 7 native american myths; 19 "old le'
+
+  kept row 5754 (class 7) title: 'sabriel (abhorsen, #1)'
+  dropped row 6357 (class 7) title: 'sabriel (abhorsen, #1)'
+    description: 'since childhood, sabriel has lived outside the walls of the old kingdom, away from the power of free magic, and away from the dead who refuse to stay '
+
+  kept row 7612 (class 7) title: 'icons (icons, #1)'
+  dropped row 9040 (class 7) title: 'icons (icons, #1)'
+    description: 'ro murmurs into my ear. "don\'t be afraid, dol. they\'re not coming for us." still, he slips his arm around me and we wait until the sky is clear. becau'
+
+  kept row 9116 (class 7) title: "what the spell? (life's a witch, #1)"
+  dropped row 9137 (class 7) title: "what the spell? (life's a witch, #1)"
+    description: "be careful what you witchfor... brooklyn sparks is invisible. because she's not a popular kid or an ubernerd, brooklyn is stuck somewhere in the middl"
+
+  kept row 14457 (class 2) title: 'the fellowship of the ring (the lord of the rings, #1)'
+  dropped row 16867 (class 2) title: 'the fellowship of the ring (the lord of the rings, #1)'
+    description: "continuing the story begun in the hobbit, this is the first part of tolkien's epic masterpiece, the lord of the rings, featuring an exclusive cover im"
+
+  kept row 14791 (class 2) title: 'to hate and to hold (anaboris clan, #1)'
+  dropped row 17131 (class 2) title: 'to hate and to hold (anaboris clan, #1)'
+    description: 'can jamie and ethan overcome their hatred for each other before the vampire marriage they are cursed into kills them both? jamie mchale has always hat'
+
+  kept row 18984 (class 3) title: 'the handfasted wife (daughters of hastings, #1)'
+  dropped row 22355 (class 3) title: 'the handfasted wife (daughters of hastings, #1)'
+    description: "the handfasted wife is the story of the norman conquest from the perspective of edith (elditha) swanneck, harold's common-law wife. she is set aside f"
+
+  kept row 19426 (class 3) title: 'victory of eagles (temeraire, #5)'
+  dropped row 22913 (class 3) title: 'victory of eagles (temeraire, #5)'
+    description: "naomi novik's triumphant debut, his majesty's dragon, introduced a dynamic new pair of heroes to the annals of fantasy fiction: the noble fighting dra"
+
+  kept row 20035 (class 3) title: "a spartan love (spartan love #1) (apollo's men #2)"
+  dropped row 22497 (class 3) title: "a spartan love (spartan love #1) (apollo's men #2)"
+    description: 'alone, andreas toils on a remote farmstead for a spartan overlord. when a kryptes enters his world, andreas fears for his life. the dread warriors sta'
+
+  kept row 21586 (class 3) title: 'hereward: the immortals (hereward, #5)'
+  dropped row 22901 (class 3) title: 'hereward: the immortals (hereward, #5)'
+    description: '1073 - under the merciless sun of the east, a dark force has risen - a norman adventurer who could rival the feared king william for bloody ambition. '
+
+  kept row 21766 (class 3) title: 'seduction of a highland lass (mccabe trilogy, #2)'
+  dropped row 22672 (class 3) title: 'seduction of a highland lass (mccabe trilogy, #2)'
+    description: "a warrior is caught between family loyalty and forbidden love in book two of maya's sensual new trilogy featuring three indomitable highlanders. fierc"
+
+  kept row 25264 (class 4) title: 'the defense'
+  dropped row 27376 (class 4) title: 'the defense'
+    description: "the truth has no place in a courtroom. the truth doesn't matter in a trial. the only thing that matters is what the prosecution can prove. eddie flynn"
+
+  kept row 25874 (class 4) title: 'a dance at the slaughterhouse (matthew scudder, #9)'
+  dropped row 27026 (class 4) title: 'a dance at the slaughterhouse (matthew scudder, #9)'
+    description: "in matt scudder's mind, money, power, and position elevate nobody above morality and the law. now the ex-cop and unlicensed p.i. has been hired to pro"
+
+  kept row 25987 (class 4) title: 'notorious nineteen (stephanie plum, #19)'
+  dropped row 27312 (class 4) title: 'notorious nineteen (stephanie plum, #19)'
+    description: "new jersey bounty hunter stephanie plum is certain of three truths: people don't just vanish into thin air. never anger old people. and don't do what "
+
+##### Examples for C. same description and genre, DIFFERENT title
+  kept row 26 (class 0) title: 'polly the party fun fairy (rainbow magic, #19; party fairies, #5)'
+  dropped row 152 (class 0) title: 'melodie the music fairy (rainbow magic, #16; party fairies, #2)'
+    description: "the party fairies have been busy preparing for the fairy king and queen's 1000th jubilee. jack frost isn't happy as it is also his 500th birthday and "
+
+  kept row 26 (class 0) title: 'polly the party fun fairy (rainbow magic, #19; party fairies, #5)'
+  dropped row 1571 (class 0) title: 'jasmine the present fairy (rainbow magic, #21; the party fairies, #7)'
+    description: "the party fairies have been busy preparing for the fairy king and queen's 1000th jubilee. jack frost isn't happy as it is also his 500th birthday and "
+
+  kept row 26 (class 0) title: 'polly the party fun fairy (rainbow magic, #19; party fairies, #5)'
+  dropped row 2260 (class 0) title: 'grace the glitter fairy (rainbow magic, #17; party fairies, #3)'
+    description: "the party fairies have been busy preparing for the fairy king and queen's 1000th jubilee. jack frost isn't happy as it is also his 500th birthday and "
+
+  kept row 26 (class 0) title: 'polly the party fun fairy (rainbow magic, #19; party fairies, #5)'
+  dropped row 2978 (class 0) title: 'cherry the cake fairy (rainbow magic, #15; party fairies, #1)'
+    description: "the party fairies have been busy preparing for the fairy king and queen's 1000th jubilee. jack frost isn't happy as it is also his 500th birthday and "
+
+  kept row 55 (class 0) title: 'the ghostly mystery (cam jansen mysteries, #16)'
+  dropped row 1371 (class 0) title: 'cam jansen and the ghostly mystery (cam jansen mysteries, #16)'
+    description: 'how do you catch a ghost? fifth-grade sleuth cam jansen is hot on the trail of a cleverly costumed robber. everybody in line for the concert saw the p'
+
+  kept row 59 (class 0) title: 'in a dark, dark room: and other scary stories'
+  dropped row 1421 (class 0) title: 'biscuit finds a friend'
+    description: 'in 1957, harper published its first i can read title, little bear, written by else holmelund minarik and illustrated by maurice sendak. large type, si'
+
+  kept row 59 (class 0) title: 'in a dark, dark room: and other scary stories'
+  dropped row 3710 (class 0) title: 'mouse soup (i can read! - level 2)'
+    description: 'in 1957, harper published its first i can read title, little bear, written by else holmelund minarik and illustrated by maurice sendak. large type, si'
+
+  kept row 92 (class 0) title: 'once upon a pet : a collection of little pet stories'
+  dropped row 2360 (class 0) title: 'once upon a pet : a collection of little pet stories (ever after high #0.1-0.6 +'
+    description: 'a brilliant collection of pet stories from the world of ever after high! featuring the pets of all your favourite characters. more fun from the world '
+
+  kept row 97 (class 0) title: 'scary stories to tell in the dark (scary stories, #1)'
+  dropped row 962 (class 0) title: 'scary stories to tell in the dark: collected from american folklore'
+    description: "this spooky addition to alvin schwartz's popular books on american folklore is filled with tales of eerie horror and dark revenge that will make you j"
+
+  kept row 100 (class 0) title: 'catwings'
+  dropped row 2412 (class 0) title: 'catwings (catwings, #1)'
+    description: 'four young cats with wings leave the city slums in search of a safe place to live, finally meeting two children with kind hands. Four young cats with '
+
+  kept row 106 (class 0) title: 'two for one (bink & gollie, #2)'
+  dropped row 251 (class 0) title: 'bink and gollie: two for one'
+    description: 'your favorite marvelous companions are back! meet them at the fair in this delightfully droll sequel to the theodor seuss geisel award-winning bink an'
+
+  kept row 120 (class 0) title: 'the wonderful wizard of oz (oz, #1)'
+  dropped row 969 (class 0) title: 'the wonderful of world oz'
+    description: "follow the yellow brick road! dorothy thinks she's lost forever when a tornado whirls her and her dog, toto, into a magical world. to get home, she mu"
+
+  kept row 120 (class 0) title: 'the wonderful wizard of oz (oz, #1)'
+  dropped row 1777 (class 0) title: 'the wonderfull wizard of oz'
+    description: "follow the yellow brick road! dorothy thinks she's lost forever when a tornado whirls her and her dog, toto, into a magical world. to get home, she mu"
+
+  kept row 120 (class 0) title: 'the wonderful wizard of oz (oz, #1)'
+  dropped row 2782 (class 0) title: 'the wonderful wizard of oz (oz #1)'
+    description: "follow the yellow brick road! dorothy thinks she's lost forever when a tornado whirls her and her dog, toto, into a magical world. to get home, she mu"
+
+  kept row 129 (class 0) title: 'jesus invites me (knowing my god)'
+  dropped row 3874 (class 0) title: 'jesus invites me: knowing my god series'
+    description: "a beloved series presents an improved design and expanded content for children to engage with jesus' words for them in matthew 11:28-30. jesus invites"
+
+##### Examples for D. same description, DIFFERENT title and genre
+  kept row 2022 (class 0) title: 'an invitation to the butterfly ball'
+  dropped row 29130 (class 5) title: 'the walrus and the carpenter'
+    description: 'boyds mills press publishes a wide range of high-quality fiction and nonfiction picture books, chapter books, novels, and nonfiction Boyds Mills Press'
+
+  kept row 2210 (class 0) title: 'english fairy tales'
+  dropped row 29061 (class 5) title: 'rabbi ben ezra: a dramatic monologue'
+    description: 'this is a pre-1923 historical reproduction that was curated for quality. quality assurance was conducted on each of these books in an attempt to remov'
