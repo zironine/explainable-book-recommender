@@ -44,7 +44,8 @@ Genres are separated by `|` when a book has several (e.g. `Fantasy|Adventure`). 
 3. Removed records with an empty description.
 4. Removed records whose class code is not in the mapping.
 5. Duplicates: a record is removed only if its title AND description are both exactly identical to an earlier record. If the copies carry different genres, the first record is kept and the genres are merged with `|` (e.g. `Romance|Young Adult`; `original_genre` is merged the same way). Records with a different title or a different description are different books and are never removed.
-6. Descriptions were not otherwise altered.
+6. Repeated sentences: within a single description, a sentence of 8 or more words that repeats an earlier sentence (ignoring case and punctuation) is removed; the first occurrence is kept as written. Shorter sentences are never touched. This runs before the empty-description and duplicate checks.
+7. Descriptions were not otherwise altered.
 
 ## Statistics
 | item | value |
@@ -55,11 +56,13 @@ Genres are separated by `|` when a book has several (e.g. `Fantasy|Adventure`). 
 | - missing descriptions | 0 |
 | - invalid class codes | 0 |
 | - duplicates | 14 |
+| Descriptions with repeated sentences removed | 33037 |
+| Repeated sentences removed in total | 213897 |
 | Books with multiple genres (merged with `|`) | 0 |
-| Kept records sharing a description with another record (different title) | 1790 |
+| Kept records sharing a description with another record (different title) | 1802 |
 | Distinct genres | 8 |
 | Books with a title | 33579 |
-| Median description length (words) | 240 |
+| Median description length (words) | 126 |
 | Shortest description (words) | 2 |
 
 | genre | books (multi-genre books count in each) |
