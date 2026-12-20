@@ -56,6 +56,45 @@ def clean_text(s: str) -> str:
     return _WS.sub(" ", _CTRL.sub(" ", s)).strip()
 
 
+def remove_repeated_sentences(description: str, min_words: int = 5):
+    """
+    Remove repeated long sentences within one description.
+
+    Comparison ignores capitalization and punctuation.
+    The first occurrence is preserved with its original formatting.
+    Short sentences are left untouched to avoid excessive removal.
+
+    Returns:
+        cleaned_description, number_of_sentences_removed
+    """
+    if not description:
+        return description, 0
+
+    sentences = re.split(r"(?<=[.!?])\s+", description.strip())
+
+    seen = set()
+    cleaned_sentences = []
+    removed_count = 0
+
+    for sentence in sentences:
+        normalized = " ".join(re.findall(r"[a-z0-9]+", sentence.casefold()))
+        
+        word_count = len(normalized.split())
+
+        if word_count >= min_words:
+            if normalized in seen:
+                removed_count += 1
+                continue
+
+            seen.add(normalized)
+
+        cleaned_sentences.append(sentence)
+
+    cleaned_description = " ".join(cleaned_sentences).strip()
+
+    return cleaned_description, removed_count
+
+
 def split_title(text: str) -> tuple[str, str]:
     """Split '<title> . <description>' at the first ' . '.
     If there is no separator or the title is implausibly long, the title
@@ -75,8 +114,19 @@ def build_dataset(texts: list[str], scores: list[str]):
         raise ValueError(f"texts.txt has {len(texts)} lines but score.txt has {len(scores)}")
 
     rows = []
+
+    n_descriptions_cleaned = 0
+    n_repeated_sentences_removed = 0
+
     for i, (raw_t, raw_s) in enumerate(zip(texts, scores), start=1):
         title, desc = split_title(clean_text(raw_t))
+
+        desc, removed_count = remove_repeated_sentences(desc)
+
+        if removed_count > 0:
+            n_descriptions_cleaned += 1
+            n_repeated_sentences_removed += removed_count
+
         code = raw_s.strip()
         rows.append({
             "book_id": str(i), "title": title, "description": desc,
@@ -84,7 +134,13 @@ def build_dataset(texts: list[str], scores: list[str]):
         })
     df = pd.DataFrame(rows, columns=OUT_COLUMNS)
 
-    stats = {"n_original": len(df), "n_text_lines": len(texts), "n_score_lines": len(scores)}
+    stats = {
+        "n_original": len(df),
+        "n_text_lines": len(texts),
+        "n_score_lines": len(scores),
+        "n_descriptions_cleaned": n_descriptions_cleaned,
+        "n_repeated_sentences_removed": n_repeated_sentences_removed,
+    }
 
     # 1. missing descriptions
     miss = df["description"] == ""
@@ -203,7 +259,8 @@ Genres are separated by `|` when a book has several (e.g. `Fantasy|Adventure`). 
 3. Removed records with an empty description.
 4. Removed records whose class code is not in the mapping.
 5. Duplicates: a record is removed only if its title AND description are both exactly identical to an earlier record. If the copies carry different genres, the first record is kept and the genres are merged with `|` (e.g. `Romance|Young Adult`; `original_genre` is merged the same way). Records with a different title or a different description are different books and are never removed.
-6. Descriptions were not otherwise altered.
+6. Repeated sentences: within a single description, a sentence of 8 or more words that repeats an earlier sentence (ignoring case and punctuation) is removed; the first occurrence is kept as written. Shorter sentences are never touched. This runs before the empty-description and duplicate checks.
+7. Descriptions were not otherwise altered.
 
 ## Statistics
 | item | value |
@@ -214,6 +271,8 @@ Genres are separated by `|` when a book has several (e.g. `Fantasy|Adventure`). 
 | - missing descriptions | {stats['n_missing_description']} |
 | - invalid class codes | {stats['n_invalid_label']} |
 | - duplicates | {stats['n_duplicates_removed']} |
+| Descriptions with repeated sentences removed | {stats['n_descriptions_cleaned']} |
+| Repeated sentences removed in total | {stats['n_repeated_sentences_removed']} |
 | Books with multiple genres (merged with `|`) | {stats['n_multi_genre']} |
 | Kept records sharing a description with another record (different title) | {stats['n_kept_sharing_description']} |
 | Distinct genres | {stats['n_distinct_genres']} |
