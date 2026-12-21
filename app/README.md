@@ -15,6 +15,11 @@ streamlit run app/app.py
   creates new `SearchEngine` objects; the index is never rebuilt.
 - Nothing in `src/` is modified and no IR algorithm is re-implemented here.
 
+## Theme
+Colours live in `.streamlit/config.toml` at the project root (parchment/coffee light theme, dark-roast/caramel dark theme;
+needs Streamlit >= 1.51). The app follows the system setting; switch with the top-right menu (⋮) > Settings > Theme.
+Run the app from the project root so Streamlit finds `.streamlit/`.
+
 Tests (headless, no browser): `python tests/test_app_ui.py`
 
 ## Layout
@@ -30,5 +35,6 @@ app/
   utils/
     bootstrap.py               sys.path + NLTK data (runs before any src import)
     load_system.py             cached dataset/index/engine creation
+    style.py                   header banner and card styling (works in light and dark)
     recommendations.py         similar books (reuses SearchEngine.search)
 ```

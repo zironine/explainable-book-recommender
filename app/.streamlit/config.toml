@@ -1,0 +1,37 @@
+# BookFinder theme: parchment & coffee.
+# Streamlit follows the system setting by default; users can switch with
+# the top-right menu (three dots) > Settings > Theme.
+# Requires Streamlit >= 1.51 (separate [theme.light] / [theme.dark] sections).
+
+[theme]
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#6F4426"                 # coffee
+backgroundColor = "#F7EFE2"              # parchment
+secondaryBackgroundColor = "#EDE0CB"     # latte (sidebar, inputs)
+textColor = "#3B2A1F"                    # espresso
+linkColor = "#8A4B1F"
+borderColor = "#CDB696"
+codeBackgroundColor = "#E6D5BA"
+codeTextColor = "#7A3E17"
+dataframeHeaderBackgroundColor = "#E6D5BA"
+chartCategoricalColors = ["#6F4426", "#B5835A", "#4E342E", "#C9A66B", "#8D6E4F", "#A0522D"]
+chartSequentialColors = ["#F4E9D6", "#E8D3B2", "#DABD92", "#C9A173", "#B58558", "#9C6B43", "#80522F", "#643D22", "#4A2B18", "#33200F"]
+
+[theme.dark]
+primaryColor = "#A06A3C"                 # caramel (dark enough for light button text)
+backgroundColor = "#1F1611"              # dark roast
+secondaryBackgroundColor = "#2D211A"     # mocha
+textColor = "#F1E4D1"                    # cream
+linkColor = "#E3BD8E"
+borderColor = "#4E3A2D"
+codeBackgroundColor = "#3A2B22"
+codeTextColor = "#EBC9A0"
+dataframeHeaderBackgroundColor = "#3A2B22"
+chartCategoricalColors = ["#D9AE80", "#B5835A", "#E8D0AE", "#A0714A", "#C9A66B", "#8D6E4F"]
+chartSequentialColors = ["#33200F", "#4A2B18", "#643D22", "#80522F", "#9C6B43", "#B58558", "#C9A173", "#DABD92", "#E8D3B2", "#F4E9D6"]

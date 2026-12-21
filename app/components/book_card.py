@@ -57,7 +57,7 @@ def open_book(book_id: str) -> None:
 def render_book_card(result: dict, rank: int | None, key_prefix: str, model: str | None = None,
                      weights: tuple[float, float] | None = None) -> None:
     book_id = result["book_id"]
-    with st.container(border=True):
+    with st.container(border=True, key=f"{key_prefix}_card_{book_id}"):
         heading = display_title(result.get("title", ""), book_id)
         st.markdown(f"#### {rank}. {heading}" if rank else f"#### {heading}")
         st.caption(f"Genre: {display_genre(result.get('genre', ''))}")

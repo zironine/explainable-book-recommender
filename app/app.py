@@ -30,6 +30,9 @@ from components.search_interface import (execute_search, genre_options, render_r
 from components.statistics import render_dataset_statistics, render_index_statistics   # noqa: E402
 from utils.load_system import DEFAULT_CONFIG, engine_key, get_data_source, get_engine, load_system   # noqa: E402
 from utils.recommendations import cached_similar_books   # noqa: E402
+from utils.style import inject_css, render_hero   # noqa: E402
+
+inject_css()
 
 st.session_state.setdefault("view", "search")
 st.session_state.setdefault("selected_book", None)
@@ -51,6 +54,7 @@ st.sidebar.title("BookFinder")
 expert_mode = st.sidebar.toggle("Expert mode", value=False,
                                 help="Show index statistics, query analysis and ranking settings.")
 cfg = render_expert_settings() if expert_mode else dict(DEFAULT_CONFIG)
+
 with st.sidebar.expander("How does the search work?"):
     st.markdown(
         "**TF-IDF** favours books that use your words often, especially words that are rare in the "
@@ -65,8 +69,7 @@ def engine_for(model: str, config: dict):
 
 
 # ---------------------------------------------------------------- header
-st.title("📚 BookFinder")
-st.write("Discover books through explainable text-based retrieval.")
+render_hero("📚 BookFinder", "Discover books through explainable text-based retrieval.")
 
 path, is_sample = get_data_source()
 if is_sample:
